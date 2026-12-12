@@ -21,12 +21,13 @@
 ## What is Eternal System?
 
 Eternal System replaces the whole stack of "PC care" tools most people end up installing — a cleaner, a startup
-manager, an uninstaller, a driver updater, a software updater, a defragmenter, a disk analyzer, a file-recovery tool,
-a network monitor, a per-app firewall and an extra security layer — with **one fast, modern app** that does all of it, explains what it does in plain words,
+manager, an uninstaller, a driver updater, a software updater, a memory cleaner, a defragmenter, a disk analyzer,
+a file-recovery tool, a network monitor, a per-app firewall and an extra security layer — with **one fast, modern app** that does all of it, explains what it does in plain words,
 and never deletes anything without asking you first.
 
 It also stays quietly in the background (icon next to the clock) to protect your PC in real time and to warn you with a
-small notification when something deserves your attention.
+small notification when something deserves your attention — while staying light: animations pause when the window is
+hidden, and the background monitoring only asks Windows for what it really needs.
 
 > Available in **English (US)**, **English (UK)**, **French**, **Spanish**, **German**, **Italian** and **Dutch** —
 > pick your language at the top of the Settings page.
@@ -37,6 +38,7 @@ small notification when something deserves your attention.
 | --- | --- |
 | 🧹 **Cleaning** | Temporary files, Windows, browser and game caches, history and cookies, Recycle Bin — with a live view of what is being cleaned. |
 | ⚡ **Startup** | Programs, scheduled tasks and services that slow down startup, turned on or off with one switch. |
+| 🧠 **Memory** *(new)* | Live RAM, virtual memory and system cache usage; frees memory in one click or automatically. |
 | 💽 **Disks** | Drive health (SMART), fragmentation analysis, TRIM for SSDs, defragmentation for hard drives. |
 | 🗑️ **Uninstall** | Programs (one or several at once) and their leftovers, built-in Windows apps, suspicious browser extensions. |
 | 🗺️ **Disk space** | A visual map of your disk: see at a glance what takes up space. |
@@ -44,8 +46,8 @@ small notification when something deserves your attention.
 | 🧰 **Toolbox** | Large files, duplicates, empty folders, broken shortcuts, file shredder, network repair, game mode. |
 | 🔄 **Software & drivers** | Software and driver updates, driver backup and restore. |
 | 🛡️ **Eternal Protection** | Real-time protection (downloads, USB drives, launched programs), quarantine, security audit, per-app camera & microphone blocking. |
-| 📶 **Network** *(new)* | Smart network manager: live bandwidth graph, usage per app, devices on your network, Wi-Fi analysis, outage history, per-app blocking and upload limit. |
-| 🧱 **Firewall & privacy** *(new)* | Sites contacted by each app, ad / tracker / malware filters, encrypted DNS, protection mode. |
+| 📶 **Network** | Smart network manager: live bandwidth graph, usage per app, devices on your network, Wi-Fi analysis, outage history, per-app blocking and upload limit. |
+| 🧱 **Firewall & privacy** | Sites contacted by each app, ad / tracker / malware filters, encrypted DNS, protection mode. |
 | 🔔 **Alerts** | Small notifications when something matters — never during a full-screen game or video. |
 
 ## Features in detail
@@ -59,6 +61,15 @@ Recycle Bin. You see **live** what is being cleaned and how much space is freed.
 Shows everything that launches with Windows — programs, **scheduled tasks** and **services** installed by your
 software — with their publisher, icon and digital-signature status. Turn anything off (or back on) with one switch.
 Services can also be set to start a bit later ("delayed") to boot faster.
+
+### 🧠 Memory *(new in 1.0.2)*
+When your PC slows down because memory is full, free it up in one click — or let Eternal System do it for you.
+- **Live view** of physical memory (RAM), virtual memory (RAM + page file) and the system cache.
+- **Choose what to clean**: the standby list (the bulk of Windows' cache), modified pages, the system file cache,
+  identical (duplicate) pages, the registry cache and — only if you tick it — the memory of open programs.
+- **Automatic cleaning** when RAM usage goes above 75, 85 or 90 %, and/or every 15 min, 30 min, 1 h or 2 h.
+  It runs quietly in the background, even when the app is minimized next to the clock.
+- Nothing is lost: Windows simply refills its caches when it needs them.
 
 ### 💽 Disks
 Physical health of your drives (SMART: temperature, wear, errors), **fragmentation analysis**, TRIM for SSDs and
@@ -96,6 +107,8 @@ restore** all your drivers.
   - **Program protection** — unsigned programs launched from Downloads or Temp are checked and stopped if dangerous.
 - Detection combines **its own rules** (fake extensions like `invoice.pdf.exe`, hidden right-to-left tricks, trapped
   USB drives, malicious shortcuts) with the **Microsoft Defender** engine built into Windows.
+- **Scans** with Microsoft Defender's engine (quick, full, or a folder you pick), showing the **elapsed time and an
+  estimate of the time left** — learned from your previous scans.
 - **Quarantine**: dangerous files are neutralized but can be restored in one click if it was a false alarm.
 - **Pause** protection for 15 min, 1 h, 4 h or until restart — it turns itself back on.
 - **Security audit** with a score: firewall, antivirus, ransomware protection, UAC, Remote Desktop, SMB1, hosts file,
@@ -103,7 +116,7 @@ restore** all your drivers.
 - **Camera & microphone**: see which apps used them and when, block them **app by app** (or for every app in one
   click), and get an alert the moment an app starts using them.
 
-### 📶 Network — smart network manager *(new in 1.0.1)*
+### 📶 Network — smart network manager
 A lightweight alternative to dedicated network monitors and limiters:
 - **Live graph** of your download and upload speed, and how much data **each app** uses.
 - **Devices on your network**: every phone, TV, console or computer connected to your box, with its maker — spot
@@ -112,7 +125,7 @@ A lightweight alternative to dedicated network monitors and limiters:
 - **Outage history**: every time your connection dropped, and for how long.
 - **Per-app control**: block an app's Internet access, or limit how fast it can upload, in one click.
 
-### 🧱 Firewall & privacy *(new in 1.0.1)*
+### 🧱 Firewall & privacy
 - See **which sites each app contacts**, as it happens.
 - **Filters** that block ads, trackers and malware sites for the whole PC (every browser and every app).
 - **Encrypted DNS**, so your Internet provider can't read the sites you visit.
