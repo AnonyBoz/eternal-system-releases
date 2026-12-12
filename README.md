@@ -38,9 +38,9 @@ hidden, and the background monitoring only asks Windows for what it really needs
 | --- | --- |
 | 🧹 **Cleaning** | Temporary files, Windows, browser and game caches, history and cookies, Recycle Bin — with a live view of what is being cleaned. |
 | ⚡ **Startup** | Programs, scheduled tasks and services that slow down startup, turned on or off with one switch. |
-| 🧠 **Memory** *(new)* | Live RAM, virtual memory and system cache usage; frees memory in one click or automatically. |
+| 🧠 **Memory** | Live RAM, virtual memory and system cache usage; frees memory in one click or automatically. |
 | 💽 **Disks** | Drive health (SMART), fragmentation analysis, TRIM for SSDs, defragmentation for hard drives. |
-| 🗑️ **Uninstall** | Programs (one or several at once) and their leftovers, built-in Windows apps, suspicious browser extensions. |
+| 🗑️ **Uninstall** | Programs (one or several at once) and **everything they leave behind** (folders, caches, shortcuts, startup entries, registry), built-in Windows apps, suspicious browser extensions. |
 | 🗺️ **Disk space** | A visual map of your disk: see at a glance what takes up space. |
 | ♻️ **File recovery** | Finds deleted files, even after emptying the Recycle Bin. |
 | 🧰 **Toolbox** | Large files, duplicates, empty folders, broken shortcuts, file shredder, network repair, game mode. |
@@ -62,7 +62,7 @@ Shows everything that launches with Windows — programs, **scheduled tasks** an
 software — with their publisher, icon and digital-signature status. Turn anything off (or back on) with one switch.
 Services can also be set to start a bit later ("delayed") to boot faster.
 
-### 🧠 Memory *(new in 1.0.2)*
+### 🧠 Memory
 When your PC slows down because memory is full, free it up in one click — or let Eternal System do it for you.
 - **Live view** of physical memory (RAM), virtual memory (RAM + page file) and the system cache.
 - **Choose what to clean**: the standby list (the bulk of Windows' cache), modified pages, the system file cache,
@@ -75,9 +75,17 @@ When your PC slows down because memory is full, free it up in one click — or l
 Physical health of your drives (SMART: temperature, wear, errors), **fragmentation analysis**, TRIM for SSDs and
 defragmentation for hard drives — never a useless defrag on an SSD.
 
-### 🗑️ Uninstall
-Uninstall one program or **several at once**, then find and remove their **leftovers** (folders go to the Recycle Bin,
-registry keys are backed up first). Also removes built-in Windows apps and lists your **browser extensions**, flagging
+### 🗑️ Uninstall *(improved in 1.0.3)*
+Uninstall one program or **several at once**, then remove **everything it leaves behind**:
+- its install folder (even when Windows doesn't record where it is), its data and **caches** in AppData (Roaming,
+  Local, LocalLow), ProgramData and Temp;
+- its Start menu folder, **broken shortcuts** on the desktop and in the Start menu;
+- **startup entries** and "App Paths" entries pointing to the removed program, its registry keys, and publisher
+  folders left empty.
+
+Safe by design: folders still used by (or named after) another installed program are never offered, folders in
+Documents / Saved Games are offered unchecked (they may hold your saves), folders go to the Recycle Bin and registry
+entries are backed up first. Also removes built-in Windows apps and lists your **browser extensions**, flagging
 those installed behind your back by other software.
 
 ### 🗺️ Disk space
