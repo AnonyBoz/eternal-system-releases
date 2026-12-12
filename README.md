@@ -5,7 +5,7 @@
 <h1 align="center">Eternal System</h1>
 
 <p align="center">
-  <b>Clean, speed up, protect and repair your Windows PC — all in one free app.</b><br>
+  <b>Clean, speed up, protect, repair and watch over your Windows PC and network — all in one free app.</b><br>
   No ads. No subscription. No data collection. No "Pro" version: every feature is included.<br>
   Created by <b>DrBoz</b>.
 </p>
@@ -21,14 +21,15 @@
 ## What is Eternal System?
 
 Eternal System replaces the whole stack of "PC care" tools most people end up installing — a cleaner, a startup
-manager, an uninstaller, a driver updater, a software updater, a defragmenter, a disk analyzer, a file-recovery tool
-and an extra security layer — with **one fast, modern app** that does all of it, explains what it does in plain words,
+manager, an uninstaller, a driver updater, a software updater, a defragmenter, a disk analyzer, a file-recovery tool,
+a network monitor, a per-app firewall and an extra security layer — with **one fast, modern app** that does all of it, explains what it does in plain words,
 and never deletes anything without asking you first.
 
 It also stays quietly in the background (icon next to the clock) to protect your PC in real time and to warn you with a
 small notification when something deserves your attention.
 
-> The interface is in **French**.
+> Available in **English (US)**, **English (UK)**, **French**, **Spanish**, **German**, **Italian** and **Dutch** —
+> pick your language at the top of the Settings page.
 
 ## At a glance
 
@@ -42,7 +43,9 @@ small notification when something deserves your attention.
 | ♻️ **File recovery** | Finds deleted files, even after emptying the Recycle Bin. |
 | 🧰 **Toolbox** | Large files, duplicates, empty folders, broken shortcuts, file shredder, network repair, game mode. |
 | 🔄 **Software & drivers** | Software and driver updates, driver backup and restore. |
-| 🛡️ **Eternal Protection** | Real-time protection (downloads, USB drives, launched programs), quarantine, security audit, camera & microphone guard. |
+| 🛡️ **Eternal Protection** | Real-time protection (downloads, USB drives, launched programs), quarantine, security audit, per-app camera & microphone blocking. |
+| 📶 **Network** *(new)* | Smart network manager: live bandwidth graph, usage per app, devices on your network, Wi-Fi analysis, outage history, per-app blocking and upload limit. |
+| 🧱 **Firewall & privacy** *(new)* | Sites contacted by each app, ad / tracker / malware filters, encrypted DNS, protection mode. |
 | 🔔 **Alerts** | Small notifications when something matters — never during a full-screen game or video. |
 
 ## Features in detail
@@ -87,18 +90,33 @@ restore** all your drivers.
 
 ### 🛡️ Eternal Protection
 - **Real-time protection** running in the background:
-  - **File shield** — every program, script or archive arriving in Downloads, Desktop, Documents or the startup
+  - **File protection** — every program, script or archive arriving in Downloads, Desktop, Documents or the startup
     folders is checked before you open it.
-  - **USB shield** — every USB drive you plug in is checked (malicious autorun, "shortcut virus", full scan).
-  - **Program shield** — unsigned programs launched from Downloads or Temp are checked and stopped if dangerous.
+  - **USB protection** — every USB drive you plug in is checked (malicious autorun, "shortcut virus", full scan).
+  - **Program protection** — unsigned programs launched from Downloads or Temp are checked and stopped if dangerous.
 - Detection combines **its own rules** (fake extensions like `invoice.pdf.exe`, hidden right-to-left tricks, trapped
   USB drives, malicious shortcuts) with the **Microsoft Defender** engine built into Windows.
 - **Quarantine**: dangerous files are neutralized but can be restored in one click if it was a false alarm.
 - **Pause** protection for 15 min, 1 h, 4 h or until restart — it turns itself back on.
 - **Security audit** with a score: firewall, antivirus, ransomware protection, UAC, Remote Desktop, SMB1, hosts file,
   DNS, Secure Boot… every issue explained and fixable in one click.
-- **Camera & microphone**: see which apps used them and when, block them for every app in one click, and get an alert
-  the moment an app starts using them.
+- **Camera & microphone**: see which apps used them and when, block them **app by app** (or for every app in one
+  click), and get an alert the moment an app starts using them.
+
+### 📶 Network — smart network manager *(new in 1.0.1)*
+A lightweight alternative to dedicated network monitors and limiters:
+- **Live graph** of your download and upload speed, and how much data **each app** uses.
+- **Devices on your network**: every phone, TV, console or computer connected to your box, with its maker — spot
+  the ones you don't recognize.
+- **Wi-Fi analysis**: nearby networks, channels and security, with advice to get a better signal.
+- **Outage history**: every time your connection dropped, and for how long.
+- **Per-app control**: block an app's Internet access, or limit how fast it can upload, in one click.
+
+### 🧱 Firewall & privacy *(new in 1.0.1)*
+- See **which sites each app contacts**, as it happens.
+- **Filters** that block ads, trackers and malware sites for the whole PC (every browser and every app).
+- **Encrypted DNS**, so your Internet provider can't read the sites you visit.
+- **Protection mode**: refuses every incoming connection — ideal on public Wi-Fi.
 
 ### 🔔 Alerts
 Small notifications in the bottom-right corner when it matters: threat blocked, new program added to startup, new
@@ -111,7 +129,7 @@ They never show up while you play or watch a video in full screen, and each one 
 2. Run it. Windows may show **"Windows protected your PC"**: the app does not have a paid code-signing certificate
    (yet). Click **More info**, then **Run anyway**.
 3. Accept the administrator prompt (the app needs it to clean, repair and protect the system), then click
-   **Installer** (Install).
+   **Install**.
 
 That's it. Eternal System then **updates itself automatically** from this page.
 
@@ -124,8 +142,10 @@ That's it. Eternal System then **updates itself automatically** from this page.
 
 ## Privacy & safety
 
-- Eternal System **collects nothing and sends nothing**. Its only connection to the Internet is to check for updates on
-  this page (and, when you ask for it, to update your software and drivers through Windows' official tools).
+- Eternal System **collects nothing and sends nothing**. It only connects to the Internet to check for updates on this
+  page, and — when you ask for it — to update your software and drivers through Windows' official tools or to download
+  the public ad / tracker / malware block lists you turn on.
+- Network monitoring happens **entirely on your PC**: no traffic is ever sent anywhere.
 - Every update is verified with its **SHA-256 fingerprint** before being installed.
 - Nothing is deleted without your confirmation; cleaned folders and leftovers go to the Recycle Bin whenever possible,
   and registry keys are backed up before removal.
