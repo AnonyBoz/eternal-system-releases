@@ -135,7 +135,10 @@ A lightweight alternative to dedicated network monitors and limiters:
 
 ### 🧱 Firewall & privacy
 - See **which sites each app contacts**, as it happens.
-- **Filters** that block ads, trackers and malware sites for the whole PC (every browser and every app).
+- **Filters** that block ads, trackers and malware sites for the whole PC (every browser and every app), plus
+  optional categories (adult content, social networks, gambling, fake news). After each update Eternal System checks
+  that websites can still be reached and puts the previous setup back if they can't; a **Reset filters** button
+  removes everything in one click, even offline.
 - **Encrypted DNS**, so your Internet provider can't read the sites you visit.
 - **Protection mode**: refuses every incoming connection — ideal on public Wi-Fi.
 
