@@ -163,7 +163,8 @@ They never show up while you play or watch a video in full screen, and each one 
 3. Accept the administrator prompt (the app needs it to clean, repair and protect the system), then click
    **Install**.
 
-That's it. Eternal System then **updates itself automatically** from this page.
+That's it. You only say "Yes" to that prompt once: afterwards Eternal System opens as administrator directly, and it
+**updates itself automatically** from this page.
 
 **Uninstall:** Windows Settings › Apps › Eternal System › Uninstall.
 
